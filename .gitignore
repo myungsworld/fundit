@@ -1,0 +1,31 @@
+# 환경 설정 (비밀키 포함)
+.env
+*.env.local
+
+# 빌드 결과물
+/build/
+*.bin
+*.abi
+
+# Go
+/backend/bin/
+*.exe
+*.test
+*.out
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (프론트엔드용)
+node_modules/
+dist/
+
+# 로그
+*.log
