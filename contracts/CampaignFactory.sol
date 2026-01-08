@@ -4,7 +4,7 @@ pragma solidity ^0.8.20;
 import "./Campaign.sol";
 
 /// @title CampaignFactory
-/// @notice 캠페인을 생성하고 관리하는 팩토리 컨트랙트
+/// @notice 펀딧(Fundit) 캠페인 생성 팩토리 컨트랙트
 /// @dev 사용자는 이 컨트랙트를 통해 새 캠페인을 생성
 contract CampaignFactory {
     // =========================================================================

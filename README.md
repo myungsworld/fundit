@@ -1,4 +1,4 @@
-# Crowdfunding Platform
+# Fundit (펀딧)
 
 블록체인 기반 크라우드펀딩 플랫폼
 
@@ -21,7 +21,7 @@
 ## 프로젝트 구조
 
 ```
-crowdfunding/
+fundit/
 ├── contracts/         # Solidity 스마트 컨트랙트
 │   ├── Campaign.sol   # 개별 캠페인
 │   └── Factory.sol    # 캠페인 생성 팩토리
