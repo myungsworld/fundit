@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    command: ["-env", "sepolia"]
+    ports:
+      - "8080:8080"
+    environment:
+      - RPC_URL=${SEPOLIA_RPC_URL}
+      - FACTORY_ADDRESS=${FACTORY_ADDRESS}
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        - NEXT_PUBLIC_CHAIN_ENV=sepolia
+        - NEXT_PUBLIC_API_URL=${API_URL:-http://localhost:8080}
+        - NEXT_PUBLIC_SEPOLIA_RPC_URL=${SEPOLIA_RPC_URL}
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    restart: unless-stopped

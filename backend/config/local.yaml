@@ -1,0 +1,11 @@
+server:
+  port: "8080"
+  readTimeout: 30
+  writeTimeout: 30
+
+rpc:
+  url: "http://localhost:8545"
+  chainId: 31337
+
+contracts:
+  factoryAddress: ""
